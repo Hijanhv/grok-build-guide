@@ -61,7 +61,7 @@ $(git diff --staged)"
 #!/bin/bash
 RESULT=$(grok -p "Review staged changes for obvious bugs. Reply only OK if fine, or list the issues.
 $(git diff --staged)" --tools "read_file,grep,list_dir")
-if [ "$RESULT" != "OK" ]; then
+if ! printf "%s" "$RESULT" | grep -qx "OK"; then
   echo "$RESULT"
   exit 1
 fi
@@ -78,17 +78,22 @@ done
 **Run in GitHub Actions**
 
 ```yaml
+- uses: actions/checkout@v4
+  with:
+    fetch-depth: 0
 - name: Install Grok Build
-  run: curl -fsSL https://x.ai/cli/install.sh | bash
+  run: |
+    curl -fsSL https://x.ai/cli/install.sh | bash
+    echo "$HOME/.grok/bin" >> "$GITHUB_PATH"
 - name: Review
   env:
     XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
   run: |
-    ~/.grok/bin/grok -p "Review this PR for bugs: $(git diff origin/main...HEAD)" \
-      --tools "read_file,grep,list_dir" > review.md
+    grok -p "Review this PR for bugs: $(git diff origin/main...HEAD)" \
+      --tools "read_file,grep,list_dir" --no-auto-update > review.md
 ```
 
-Check where the installer puts the binary on your runner (`which grok`) and adjust the path if needed.
+Add `XAI_API_KEY` under your repo's Settings, then Secrets and variables, then Actions.
 
 ## Long jobs inside the app
 

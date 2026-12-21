@@ -43,4 +43,4 @@ Official page: [x.ai/bot](https://x.ai/bot)
 
 ## How to get access
 
-Both need a Grok account. Plans and prices change often, and different articles report different numbers, so check the official [pricing on x.ai](https://x.ai/bot) before you pay. For Grok Build you can also sign in with an xAI API key and pay per use (see [Setup](02-setup.md)).
+Both need a Grok account. Plans and prices change often, and different articles report different numbers, so check the official [plans page](https://cursor.com/help/grok-bot/plans) before you pay. For Grok Build you can also sign in with an xAI API key and pay per use (see [Setup](02-setup.md)).

@@ -12,8 +12,7 @@ Jump to: [Grok Build docs](#grok-build-official-docs) · [Grok Bot docs](#grok-b
 - [Source code: xai-org/grok-build](https://github.com/xai-org/grok-build)
 - [Docs home](https://docs.x.ai/build/overview)
 - [Launch post](https://x.ai/news/grok-build-cli)
-- [Product page](https://x.ai/cli)
-- [What's new](https://docs.x.ai/build/whats-new) and [changelog](https://x.ai/build/changelog)
+- [What's new](https://docs.x.ai/build/whats-new)
 
 **Using it**
 - [Modes and commands](https://docs.x.ai/build/modes-and-commands)
