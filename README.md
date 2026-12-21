@@ -58,6 +58,18 @@ That's most of the skill. The rest of this guide is the details.
 
 ---
 
+## The best links, if you only open five
+
+1. [Grok Build docs](https://docs.x.ai/build/overview): the official manual
+2. [Getting Started With Grok Build](https://learn.grok.com/courses/getting-started-with-grok-build): free course with a badge
+3. [Grok Bot guides](https://grok.com/guides/bot): 47 official guides with prompts, by job
+4. [Grok Bot Field Notes](https://github.com/unicodef1wn/grokbot-field-notes): what the Grok Bot team learned building live for 72 hours
+5. [xAI Cookbook](https://github.com/xai-org/xai-cookbook): official examples for building on the API
+
+All 100+ checked links, sorted: [RESOURCES.md](RESOURCES.md)
+
+---
+
 ## Contributing
 
 Found a broken link, a wrong command, or a better prompt? Open an issue or a pull request. Run `./scripts/check-links.sh` before you send it.

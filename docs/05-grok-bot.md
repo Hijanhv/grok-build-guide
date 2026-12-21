@@ -40,6 +40,16 @@ moved more than 20% from the week before.
 - Check its work every day for the first week.
 - Remember: anything a Bot can read, it can repeat. Keep private data out of channels it reads unless it needs it.
 
+## Learn from the people who built it
+
+- [Official guides, by team](https://grok.com/guides/bot): 47 step-by-step guides for sales, support, marketing, engineering, design and more, with the prompts.
+- [Marketplace](https://x.ai/bot/marketplace): ready-made bots you can install and change.
+- [Grok Bot Field Notes](https://github.com/unicodef1wn/grokbot-field-notes): rules, role playbooks and 40 failures from the Grok Bot team's 72-hour live build. Read `ANTIPATTERNS.md` before you build your second bot.
+- [Approvals, security and privacy](https://docs.x.ai/grok-bot/approvals-security-and-privacy): read this before you connect real accounts.
+- Free courses: [Introduction to Grok Bot](https://learn.grok.com/courses/introduction-to-grok-bot) and [Grok Bot Best Practices](https://learn.grok.com/learn/article/grok-bot-best-practices).
+
+More in [RESOURCES.md](../RESOURCES.md#grok-bot-official-docs).
+
 ## Grok Bot vs Grok Build
 
 Grok Bot is for work in apps and browsers. For real changes to code, use Grok Build (see [01](01-what-they-are.md)).
